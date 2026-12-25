@@ -4,10 +4,14 @@ import { getFirestore, collection, doc, addDoc, updateDoc, deleteDoc, onSnapshot
 
 // COLE AQUI a configuração do seu projeto Firebase
 const firebaseConfig = {
-  apiKey: "SUA_API_KEY",
-  authDomain: "SEU_PROJETO.firebaseapp.com",
-  projectId: "SEU_PROJETO",
-  appId: "SEU_APP_ID"
+  apiKey: "AIzaSyAFVBFBCqkW9iwfIuxI9BKaWMcgJkeSsw8",
+  authDomain: "organiza-359ff.firebaseapp.com",
+  projectId: "organiza-359ff",
+  storageBucket: "organiza-359ff.firebasestorage.app",
+  messagingSenderId: "288125139479",
+  appId: "1:288125139479:web:205a60ed1d55b367e7fa52",
+  measurementId: "G-CRHN15JH5N"
+
 };
 
 const app = initializeApp(firebaseConfig);
